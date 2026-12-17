@@ -1,0 +1,2 @@
+# stockpos-web
+App web
